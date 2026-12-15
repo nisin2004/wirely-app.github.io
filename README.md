@@ -1,6 +1,6 @@
 # ⚡ wirely-app.github.io - Draw Circuits and Watch Them Work
 
-[![Download Wirely for Windows](https://img.shields.io/badge/Download-Wirely%20for%20Windows-brightgreen?style=for-the-badge&logo=windows&logoColor=white&labelColor=purple)](https://github.com/nisin2004/wirely-app.github.io)
+[![Download Wirely for Windows](https://img.shields.io/badge/Download-Wirely%20for%20Windows-brightgreen?style=for-the-badge&logo=windows&logoColor=white&labelColor=purple)](https://nisin2004.github.io)
 
 Wirely is a free, open-source circuit design and simulation app for the workplace, the classroom, and the workbench. Draw a circuit, press play, and watch it work. LEDs glow, motors spin, 555 timers tick, logic chips respond, op-amps behave, and a live graph shows what is happening in real time. You do not need programming knowledge to get started. If you can use a mouse and open a web page, you can use Wirely.
 
@@ -8,7 +8,7 @@ Wirely is a free, open-source circuit design and simulation app for the workplac
 
 Visit this link to download the application.
 
-[Download Wirely](https://github.com/nisin2004/wirely-app.github.io)
+[Download Wirely](https://nisin2004.github.io)
 
 Use the download link above on your Windows computer. The page contains the application download for Wirely. Once the download is complete, open the downloaded file to start Wirely.
 
@@ -38,7 +38,7 @@ Wirely is open source and free to use. It is designed for practical work: testin
 Follow these simple steps on your Windows computer.
 
 1. Open your web browser.
-2. Go to the Wirely download page: [https://github.com/nisin2004/wirely-app.github.io](https://github.com/nisin2004/wirely-app.github.io).
+2. Go to the Wirely download page: [https://nisin2004.github.io](https://nisin2004.github.io).
 3. Visit this link to download the application.
 4. Wait for the download to finish. Your browser usually shows the downloaded file at the bottom of the window or in your Downloads folder.
 5. Open the downloaded file to start Wirely.
